@@ -87,7 +87,7 @@ flowchart LR
 
 ### On Windows
 
-Double-click `build.cmd`. It uses the compiler that ships with Windows and places `ScanAnhang.exe` next to the script. This script has not been tried on a Windows computer yet.
+Double-click `build.cmd`. It uses the compiler that ships with Windows and places `ScanAnhang.exe` next to the script.
 
 That compiler only supports C# 5, so the code avoids newer syntax such as `$"…"` or `?.`.
 
@@ -111,19 +111,6 @@ On the first run, `build.sh` downloads the .NET Framework 4.8 reference assembli
 | `SIM_FEEDER=1` | Scanner with document feeder |
 | `SIM_WORD=missing` or `broken` | Word is missing or cannot open the document |
 | `SIM_PDF=1` | Appending fails and the fallback is used (needs `qpdf` and ImageMagick) |
-
-## Test status
-
-Tested:
-
-- Appending to 1,176 sample PDFs: 1,111 processed, 65 rejected, mostly damaged or encrypted files
-- The full workflow in the simulation with Word and RTF documents, including the error cases above
-- Scanning, converting and appending on a real Windows computer with a scanner and Word, including RTF documents
-
-Still open:
-
-- The fallback with real Word
-- Scanning from a real document feeder
 
 ## Versions
 
