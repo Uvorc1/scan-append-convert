@@ -1,0 +1,36 @@
+ScanAnhang - Scans an ein Word- oder RTF-Dokument anhängen und als PDF speichern
+
+STARTEN
+1. ZIP-Datei mit der rechten Maustaste anklicken, "Alle extrahieren" wählen.
+2. ScanAnhang.exe doppelklicken.
+3. Im Programm unten auf "Desktop-Symbol anlegen" klicken. Danach kann der
+   entpackte Ordner gelöscht werden.
+
+BENUTZEN
+1. "Dokument auswählen": das Word- oder RTF-Dokument aussuchen.
+2. Seite auf den Scanner legen, "Seite scannen". Für jede weitere Seite wiederholen.
+3. Wenn gewünscht, bei "Name der PDF" einen eigenen Namen eintragen. Sonst heißt
+   die PDF wie das Dokument.
+4. "PDF erstellen". Die PDF liegt danach im selben Ordner wie das Dokument.
+
+GUT ZU WISSEN
+- Das Dokument wird nie verändert.
+- Vorhandene PDFs werden nie überschrieben, die neue heißt dann z. B. "Brief (2).pdf".
+- Ein Klick auf eine gescannte Seite vergrößert sie.
+- Mit "Bilddatei hinzufügen" lassen sich auch fertige Scans aus Windows-Fax und
+  -Scan oder Fotos anhängen.
+
+VORAUSSETZUNGEN
+Windows 11, installiertes Microsoft Word, eingerichteter Scanner.
+
+WENN ETWAS NICHT KLAPPT
+Unten rechts auf "Protokoll" klicken und den Inhalt weitergeben. Der Inhalt der
+Dokumente steht dort nicht, in Fehlermeldungen können aber Dateinamen vorkommen.
+
+AKTUALISIEREN
+Altes ScanAnhang schließen, die neue ScanAnhang.exe aus dem entpackten Ordner starten
+und wieder auf "Desktop-Symbol anlegen" klicken.
+
+ENTFERNEN
+Desktop-Symbol und Eintrag im Startmenü löschen, dazu die Ordner
+%LOCALAPPDATA%\Programs\ScanAnhang und %LOCALAPPDATA%\ScanAnhang.

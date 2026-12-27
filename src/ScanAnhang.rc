@@ -1,0 +1,14 @@
+1 ICON "ScanAnhang.ico"
+1 24 "ScanAnhang.manifest"
+1 VERSIONINFO
+FILEVERSION 1,3,0,0
+PRODUCTVERSION 1,3,0,0
+BEGIN
+ BLOCK "StringFileInfo" BEGIN BLOCK "040704B0" BEGIN
+  VALUE "FileDescription", "ScanAnhang"
+  VALUE "ProductName", "ScanAnhang"
+  VALUE "FileVersion", "1.3.0.0"
+  VALUE "OriginalFilename", "ScanAnhang.exe"
+ END END
+ BLOCK "VarFileInfo" BEGIN VALUE "Translation", 0x407, 1200 END
+END

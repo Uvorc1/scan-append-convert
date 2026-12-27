@@ -1,0 +1,5 @@
+using System; using System.IO; using System.Drawing; using System.Collections.Generic; using ScanAnhang;
+class B{ static void Main(string[] a){ Directory.CreateDirectory("bt"); Directory.CreateDirectory("/tmp/scan-test"); File.WriteAllText("/tmp/scan-test/letter.docx","x"); foreach(var f in a){ var l=Bilder.AlsJpeg(f,"bt"); Console.Write(Path.GetFileName(f)+": "); foreach(var j in l){ var i=JpegInfo.Lesen(File.ReadAllBytes(j)); Console.Write(i.Breite+"x"+i.Hoehe+"/"+i.Kanaele+" "); } Console.WriteLine(); if(f.Contains("exif")) File.Copy(l[0],"bt/exif.jpg",true);} 
+ Console.WriteLine(Ablauf.FreierName("/tmp/scan-test/letter.docx"));
+ File.WriteAllText("bt/x.pdf","old"); try{ Ablauf.Ablegen(a[0],"bt/x.pdf"); Console.WriteLine("OVERWRITTEN"); }catch(IOException){ Console.WriteLine("existing file kept: "+File.ReadAllText("bt/x.pdf")); }
+ using(var s=new FileStream("/tmp/scan-test/letter.docx",FileMode.Open,FileAccess.ReadWrite,FileShare.Read)) Console.WriteLine("detected as open: "+Word.IstGeoeffnet("/tmp/scan-test/letter.docx")); } }
