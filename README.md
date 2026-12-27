@@ -118,12 +118,10 @@ Tested:
 
 - Appending to 1,176 sample PDFs: 1,111 processed, 65 rejected, mostly damaged or encrypted files
 - The full workflow in the simulation with Word and RTF documents, including the error cases above
-- Conversion with real Word on a Windows computer
+- Scanning, converting and appending on a real Windows computer with a scanner and Word, including RTF documents
 
 Still open:
 
-- Appending scans on a Windows computer since the fix in version 1.1
-- RTF documents with real Word
 - The fallback with real Word
 - Scanning from a real document feeder
 
